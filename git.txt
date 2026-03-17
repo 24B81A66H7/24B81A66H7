@@ -1,0 +1,5 @@
+Git is a distributed version control system.
+It helps track changes in sourse code.
+Git allows multiple developers to collaborate.
+GitHub is a cloud platform to host Git repositories.
+
